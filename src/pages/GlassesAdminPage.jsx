@@ -16,7 +16,7 @@ import {
 
 const API_URL = (
   import.meta.env.VITE_API_URL ||
-  "https://acess-backend-production-8856.up.railway.app"
+  "https://api.sitsolution.net"
 ).replace(/\/+$/, "");
 
 /* =========================================================

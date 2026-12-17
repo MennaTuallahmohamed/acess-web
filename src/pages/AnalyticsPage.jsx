@@ -30,7 +30,7 @@ import "../styles/AnalyticsPage.css";
 const API_BASE_URL =
   localStorage.getItem("api_base_url") ||
   import.meta.env.VITE_API_BASE_URL ||
-  "http://localhost:3000";
+  "https://api.sitsolution.net";
 
 const getToken = () =>
   localStorage.getItem("token") ||

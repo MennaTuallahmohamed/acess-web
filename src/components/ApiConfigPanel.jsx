@@ -46,7 +46,7 @@ export function ApiConfigPanel({ initialConfig, onSave, loading = false }) {
         </div>
 
         <span className="hint">
-          Tip: use <code>http://localhost:3000</code>
+          Tip: use <code>https://api.sitsolution.net</code>
         </span>
       </div>
 
@@ -57,7 +57,7 @@ export function ApiConfigPanel({ initialConfig, onSave, loading = false }) {
             type="text"
             value={baseUrl}
             onChange={(e) => setBaseUrl(e.target.value)}
-            placeholder="http://localhost:3000"
+            placeholder="https://api.sitsolution.net"
           />
         </label>
 

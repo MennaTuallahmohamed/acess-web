@@ -891,7 +891,7 @@ function pickBaseUrl(propBaseUrl) {
     fromProp ||
     fromEnv ||
     fromStorage ||
-    "https://acess-backend-production-8856.up.railway.app";
+    "https://api.sitsolution.net";
 
   return value.replace(/\/+$/, "");
 }

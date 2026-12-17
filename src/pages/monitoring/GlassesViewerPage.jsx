@@ -9,7 +9,7 @@ import { useLang } from "../../context/LanguageContext";
 
 const API_URL = (
   import.meta.env.VITE_API_URL ||
-  "https://acess-backend-production-8856.up.railway.app"
+  "https://api.sitsolution.net"
 ).replace(/\/+$/, "");
 
 const TEXT = {
@@ -81,7 +81,7 @@ const TEXT = {
 
     sessionExpired: "Your session has expired. Sign in again.",
     endpointMissing:
-      "Gate Glass backend routes are not deployed on Railway yet.",
+      "Gate Glass backend routes are not deployed on the server yet.",
     failedLoad: "Failed to load Gate Glass data.",
     detailsTitle: "Gate Glass Details",
   },
@@ -154,7 +154,7 @@ const TEXT = {
 
     sessionExpired: "انتهت الجلسة. سجّلي الدخول مرة أخرى.",
     endpointMissing:
-      "مسارات زجاج البوابات لم تُنشر على Railway حتى الآن.",
+      "مسارات زجاج البوابات لم تُنشر على Smart IT server حتى الآن.",
     failedLoad: "تعذر تحميل بيانات زجاج البوابات.",
     detailsTitle: "تفاصيل زجاج البوابة",
   },

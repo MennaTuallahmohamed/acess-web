@@ -29,7 +29,7 @@ const CONFIGURED_API_BASE_URL = String(
   .replace(/\/+$/, "");
 
 const API_BASE_URL =
-  "https://acess-backend-production-8856.up.railway.app";
+  "https://api.sitsolution.net";
 
 const PAGE_BATCH_SIZE = 100;
 const REQUEST_CONCURRENCY = 5;
@@ -1510,7 +1510,7 @@ export default function SoftwareAdminPage({ onBack, currentUser }) {
           loadFirstAvailable(ENDPOINTS.issues, setLoadStage, true),
         ]);
 
-      // Railway currently has no public list endpoints for Morpho repairs or
+      // The backend currently has no public list endpoints for Morpho repairs or
       // IssueSolution records. Morpho rows are still derived from activity logs,
       // and ticket resolution steps come directly from /issues/tickets.
       const morphoRows = [];
@@ -1927,7 +1927,7 @@ export default function SoftwareAdminPage({ onBack, currentUser }) {
           </div>
         ) : (
           <div className="sa-alert success">
-            Loaded {tasks.length} task(s), {items.length} task item(s), {tickets.length} problem ticket(s), {issues.length} complete issue record(s), {activity.length} activity row(s) and {morpho.length} Morpho record(s). The ISSUES section uses the full Railway /issues/tickets register with no visible page limit.
+            Loaded {tasks.length} task(s), {items.length} task item(s), {tickets.length} problem ticket(s), {issues.length} complete issue record(s), {activity.length} activity row(s) and {morpho.length} Morpho record(s). The ISSUES section uses the full backend /issues/tickets register with no visible page limit.
           </div>
         )}
 
@@ -1939,7 +1939,7 @@ export default function SoftwareAdminPage({ onBack, currentUser }) {
           <MetricCard icon="clock" label="Pending" value={metrics.pendingItems} caption="Waiting or in progress" tone="orange" onClick={() => { setTab("ITEMS"); setFilters((old) => ({ ...old, status: "PENDING" })); }} />
           <MetricCard icon="issue" label="Open Tickets" value={metrics.openTickets} caption="Open or in progress" tone="pink" onClick={() => setTab("TICKETS")} />
           <MetricCard icon="check" label="Resolved Tickets" value={metrics.resolvedTickets} caption="Closed with solution" tone="teal" onClick={() => setTab("TICKETS")} />
-          <MetricCard icon="issue" label="Issues" value={metrics.issues} caption="Complete Railway ticket register" tone="red" onClick={() => setTab("ISSUES")} />
+          <MetricCard icon="issue" label="Issues" value={metrics.issues} caption="Complete backend ticket register" tone="red" onClick={() => setTab("ISSUES")} />
           <MetricCard icon="morpho" label="Morpho Records" value={metrics.morphoRepairs} caption="Repairs and review history" tone="navy" onClick={() => setTab("MORPHO")} />
         </section>
 
@@ -2148,7 +2148,7 @@ export default function SoftwareAdminPage({ onBack, currentUser }) {
               <table className="sa-issues-table">
                 <thead><tr><th>Issue</th><th>Location</th><th>People</th><th>Status</th><th>Dates</th><th>Summary</th><th>Action</th></tr></thead>
                 <tbody>
-                  {!filteredIssues.length ? <EmptyTable message="No matching issues from the Railway ticket register" /> : filteredIssues.map((issue) => (
+                  {!filteredIssues.length ? <EmptyTable message="No matching issues from the backend ticket register" /> : filteredIssues.map((issue) => (
                     <tr key={issue.id}>
                       <td className="sa-title-cell">
                         <strong>#{issue.id} · {issue.title}</strong>

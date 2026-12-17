@@ -5,7 +5,7 @@ const API_BASE =
   localStorage.getItem("api_base_url") ||
   import.meta.env.VITE_API_BASE_URL ||
   import.meta.env.VITE_API_URL ||
-  "https://acess-backend-production-8856.up.railway.app";
+  "https://api.sitsolution.net";
 
 const getToken = () =>
   localStorage.getItem("token") ||

@@ -19,7 +19,7 @@ function getBaseUrl() {
   return (
     localStorage.getItem("apiBaseUrl") ||
     localStorage.getItem("baseUrl") ||
-    "http://localhost:3000"
+    "https://api.sitsolution.net"
   );
 }
 

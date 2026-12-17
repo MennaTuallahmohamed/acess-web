@@ -25,7 +25,7 @@ import {
    - Off-screen records and images stay lightweight through browser lazy rendering.
 ========================================================= */
 
-const DEFAULT_API_BASE = "https://acess-backend-production-8856.up.railway.app";
+const DEFAULT_API_BASE = "https://api.sitsolution.net";
 const CACHE_KEY = "smartit_exact_backend_inspections_cache_v3";
 const SERVER_PAGE_SIZE = 250;
 const PAGE_FETCH_CONCURRENCY = 4;
@@ -1645,7 +1645,7 @@ function imagePathCandidates(path, base) {
         add(value);
       }
 
-      // Old Railway/local absolute URLs and server filesystem paths can still
+      // Legacy server/local absolute URLs and server filesystem paths can still
       // be recovered when the public file is exposed under /uploads/.
       addUploadFallback(`${parsed.pathname}${parsed.search}`);
 

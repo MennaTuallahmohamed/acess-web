@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 
-const DEFAULT_API_BASE_URL = "https://acess-backend-production-8856.up.railway.app";
+const DEFAULT_API_BASE_URL = "https://api.sitsolution.net";
 
 const LOCATIONS_CSS = `
 .loc-root *, .loc-root *::before, .loc-root *::after {

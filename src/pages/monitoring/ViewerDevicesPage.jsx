@@ -751,7 +751,7 @@ const VIEWER_DEVICES_CSS = `
 `;
 
 /* ─────────────────── constants / helpers ─────────────────── */
-const DEFAULT_API_BASE = "https://acess-backend-production-8856.up.railway.app";
+const DEFAULT_API_BASE = "https://api.sitsolution.net";
 
 function getBaseUrl(apiBaseUrl = "") {
   const raw =
